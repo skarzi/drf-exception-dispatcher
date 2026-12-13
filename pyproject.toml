@@ -11,7 +11,7 @@ authors = [
 ]
 keywords = [
   "django",
-  "django-exceptions",
+  "django>=6.1.4,<7",
   "django-rest-framework",
   "exception-dispatcher",
   "exception-handler",
