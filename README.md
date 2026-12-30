@@ -5,6 +5,8 @@ A Django REST framework
 built with
 [`functools.singledispatch`](https://docs.python.org/3/library/functools.html#functools.singledispatch).
 
+See the [changelog](CHANGELOG.md) for release notes and unreleased changes.
+
 ## Compatibility
 
 - Python 3.12+
